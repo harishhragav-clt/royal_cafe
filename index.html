@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Café | Premium Coffee &amp; Dining</title>
+  <meta name="description" content="Experience luxury dining at Royal Café. Handcrafted coffee, fresh desserts, and a premium ambiance.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">Royal Café</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#booking">Book Seat</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#location">Location</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#booking" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.8rem;">Book a Table</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="badge-year">Since 1998</span>
+      <h1 class="text-gold">Experience Royal Taste Like Never Before</h1>
+      <p>Handcrafted Coffee • Fresh Desserts • Premium Dining Experience</p>
+      <div class="hero-btns">
+        <a href="#reservation" class="btn btn-primary">Book a Table</a>
+        <a href="#menu" class="btn btn-outline">Explore Menu</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?q=80&w=2070&auto=format&fit=crop" alt="Royal Cafe Interior">
+      </div>
+      <div class="about-text">
+        <h2 class="text-gold">A Legacy of Luxury Taste</h2>
+        <p>Welcome to Royal Café, where every cup tells a story of passion and excellence. We source the finest beans globally to craft beverages that awaken your senses.</p>
+        <ul class="features-list">
+          <li><i class="fas fa-leaf"></i> Premium Ingredients</li>
+          <li><i class="fas fa-utensils"></i> Experienced Chefs</li>
+          <li><i class="fas fa-coffee"></i> Freshly Brewed Coffee</li>
+          <li><i class="fas fa-couch"></i> Comfortable Ambience</li>
+        </ul>
+        <div class="stats">
+          <div class="stat-item">
+            <h3>50K+</h3>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat-item">
+            <h3>120+</h3>
+            <p>Menu Items</p>
+          </div>
+          <div class="stat-item">
+            <h3>4.9</h3>
+            <p>Rating</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       SIGNATURE MENU SECTION — Full Premium 22 Items
+  ════════════════════════════════════════════════════ -->
+  <section id="menu" class="menu">
+    <div class="section-header">
+      <h2 class="text-gold">Our Signature Collection</h2>
+      <p>Discover our meticulously crafted dishes and beverages designed to indulge your palate.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="coffee"><i class="fas fa-coffee"></i> Coffee</button>
+      <button class="tab-btn" data-filter="snacks"><i class="fas fa-utensils"></i> Snacks</button>
+      <button class="tab-btn" data-filter="desserts"><i class="fas fa-birthday-cake"></i> Desserts</button>
+    </div>
+
+    <div class="menu-grid" id="menu-grid">
+
+      <!-- ═══════ COFFEE (8 items) ═══════ -->
+
+      <div class="menu-card" data-category="coffee">
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?q=80&w=700&auto=format&fit=crop" alt="Espresso" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Espresso" data-price="₹149" data-rating="4.9" data-desc="Pure, bold espresso — a single shot of perfection from the finest Arabica beans."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Espresso</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Pure, bold espresso — a single shot from the finest Arabica beans.</p>
+          <div class="menu-actions">
+            <span class="price">₹149</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?q=80&w=700&auto=format&fit=crop" alt="Cappuccino" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Cappuccino" data-price="₹189" data-rating="4.8" data-desc="Classic Italian cappuccino with silky foam and a rich espresso balance."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Cappuccino</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Classic Italian cappuccino with silky foam and rich espresso balance.</p>
+          <div class="menu-actions">
+            <span class="price">₹189</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=700&auto=format&fit=crop" alt="Latte" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Latte" data-price="₹199" data-rating="4.9" data-desc="Smooth and creamy latte with velvety steamed milk and delicate latte art."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Latte</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Smooth and creamy latte with velvety steamed milk and delicate latte art.</p>
+          <div class="menu-actions">
+            <span class="price">₹199</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?q=80&w=700&auto=format&fit=crop" alt="Mocha" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Mocha" data-price="₹229" data-rating="4.8" data-desc="Indulgent mocha blending rich espresso with premium Belgian chocolate."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Mocha</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Indulgent mocha blending rich espresso with premium Belgian chocolate.</p>
+          <div class="menu-actions">
+            <span class="price">₹229</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="badge-new">New</span>
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?q=80&w=700&auto=format&fit=crop" alt="Cold Coffee" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Cold Coffee" data-price="₹179" data-rating="4.7" data-desc="Chilled blended coffee over ice — refreshing, bold and smooth."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Cold Coffee</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+          </div>
+          <p class="menu-desc">Chilled blended coffee over ice — refreshing, bold and smooth.</p>
+          <div class="menu-actions">
+            <span class="price">₹179</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=700&auto=format&fit=crop" alt="Caramel Macchiato" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Caramel Macchiato" data-price="₹249" data-rating="4.9" data-desc="Layered espresso with steamed milk and a luscious caramel drizzle on top."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Caramel Macchiato</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Layered espresso with steamed milk and luscious caramel drizzle on top.</p>
+          <div class="menu-actions">
+            <span class="price">₹249</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=700&auto=format&fit=crop" alt="Hazelnut Latte" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Hazelnut Latte" data-price="₹259" data-rating="5.0" data-desc="Silky latte enriched with warm hazelnut notes — nutty, sweet perfection."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Hazelnut Latte</h3>
+            <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+          </div>
+          <p class="menu-desc">Silky latte enriched with warm hazelnut notes — nutty, sweet perfection.</p>
+          <div class="menu-actions">
+            <span class="price">₹259</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="coffee">
+        <span class="badge-new">New</span>
+        <span class="menu-cat-badge coffee-badge"><i class="fas fa-coffee"></i> Coffee</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=700&auto=format&fit=crop" alt="Irish Coffee" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Irish Coffee" data-price="₹279" data-rating="4.8" data-desc="Warm brewed coffee topped with whipped cream — a royal classic."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Irish Coffee</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Warm brewed coffee topped with whipped cream — a royal classic.</p>
+          <div class="menu-actions">
+            <span class="price">₹279</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════ SNACKS (8 items) ═══════ -->
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?q=80&w=700&auto=format&fit=crop" alt="French Fries" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="French Fries" data-price="₹149" data-rating="4.8" data-desc="Golden crispy fries seasoned with secret herbs and served with dipping sauce."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>French Fries</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Golden crispy fries seasoned with secret herbs and dipping sauce.</p>
+          <div class="menu-actions">
+            <span class="price">₹149</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?q=80&w=700&auto=format&fit=crop" alt="Veg Sandwich" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Veg Sandwich" data-price="₹179" data-rating="4.9" data-desc="Freshly toasted sandwich loaded with crunchy veggies, cheese and mayo."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Veg Sandwich</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Freshly toasted with crunchy veggies, cheese and creamy mayo.</p>
+          <div class="menu-actions">
+            <span class="price">₹179</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1619096252214-ef06c45683e3?q=80&w=700&auto=format&fit=crop" alt="Chicken Sandwich" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Chicken Sandwich" data-price="₹229" data-rating="4.8" data-desc="Grilled chicken breast with smoky sauce, lettuce and premium brioche bun."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Chicken Sandwich</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Grilled chicken with smoky sauce and lettuce in a premium brioche bun.</p>
+          <div class="menu-actions">
+            <span class="price">₹229</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=700&auto=format&fit=crop" alt="Premium Burger" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Premium Burger" data-price="₹249" data-rating="4.9" data-desc="Juicy 150g patty with cheddar, caramelised onion and our secret sauce."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Premium Burger</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Juicy 150g patty with cheddar, caramelised onion and secret sauce.</p>
+          <div class="menu-actions">
+            <span class="price">₹249</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=700&auto=format&fit=crop" alt="Artisan Pizza" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Artisan Pizza" data-price="₹399" data-rating="5.0" data-desc="Wood-fired thin crust pizza with premium toppings and hand-stretched mozzarella."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Artisan Pizza</h3>
+            <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+          </div>
+          <p class="menu-desc">Wood-fired thin crust with premium toppings and hand-stretched mozzarella.</p>
+          <div class="menu-actions">
+            <span class="price">₹399</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91798d0e5e?q=80&w=700&auto=format&fit=crop" alt="Creamy Pasta" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Creamy Pasta" data-price="₹299" data-rating="4.8" data-desc="Al dente pasta in a rich creamy Alfredo sauce with herbs and parmesan."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Creamy Pasta</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Al dente pasta in a rich Alfredo sauce with herbs and parmesan.</p>
+          <div class="menu-actions">
+            <span class="price">₹299</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1619531040576-f9416740661f?q=80&w=700&auto=format&fit=crop" alt="Garlic Bread" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Garlic Bread" data-price="₹169" data-rating="4.7" data-desc="Toasted baguette slices with roasted garlic butter, herbs and melted cheese."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Garlic Bread</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+          </div>
+          <p class="menu-desc">Toasted baguette with roasted garlic butter, herbs and melted cheese.</p>
+          <div class="menu-actions">
+            <span class="price">₹169</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="snacks">
+        <span class="menu-cat-badge snack-badge"><i class="fas fa-utensils"></i> Snacks</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?q=80&w=700&auto=format&fit=crop" alt="Loaded Nachos" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Loaded Nachos" data-price="₹199" data-rating="4.8" data-desc="Crispy tortilla chips loaded with cheese, jalapeños, salsa and sour cream."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Loaded Nachos</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Crispy tortilla chips with cheese, jalapeños, salsa and sour cream.</p>
+          <div class="menu-actions">
+            <span class="price">₹199</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ═══════ DESSERTS (6 items) ═══════ -->
+
+      <div class="menu-card" data-category="desserts">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?q=80&w=700&auto=format&fit=crop" alt="Chocolate Cake" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Chocolate Cake" data-price="₹249" data-rating="4.9" data-desc="Moist layers of dark chocolate sponge with ganache and velvet frosting."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Chocolate Cake</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Moist layers of dark chocolate sponge with ganache and velvet frosting.</p>
+          <div class="menu-actions">
+            <span class="price">₹249</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=700&auto=format&fit=crop" alt="New York Cheesecake" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="New York Cheesecake" data-price="₹299" data-rating="5.0" data-desc="Velvety New York-style cheesecake with a buttery graham cracker crust."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>New York Cheesecake</h3>
+            <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+          </div>
+          <p class="menu-desc">Velvety New York-style cheesecake with a buttery graham cracker crust.</p>
+          <div class="menu-actions">
+            <span class="price">₹299</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?q=80&w=700&auto=format&fit=crop" alt="Fudge Brownie" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Fudge Brownie" data-price="₹189" data-rating="4.8" data-desc="Dense, fudgy chocolate brownie with a crisp top and gooey centre."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Fudge Brownie</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Dense, fudgy chocolate brownie with a crisp top and gooey centre.</p>
+          <div class="menu-actions">
+            <span class="price">₹189</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <span class="badge-new">New</span>
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?q=80&w=700&auto=format&fit=crop" alt="Red Velvet Cake" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Red Velvet Cake" data-price="₹279" data-rating="4.9" data-desc="Vibrant red velvet layers with luscious cream cheese frosting throughout."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Red Velvet Cake</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <p class="menu-desc">Vibrant red velvet layers with luscious cream cheese frosting throughout.</p>
+          <div class="menu-actions">
+            <span class="price">₹279</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=700&auto=format&fit=crop" alt="Ice Cream Sundae" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Ice Cream Sundae" data-price="₹249" data-rating="4.8" data-desc="Three scoops of artisan ice cream with hot fudge, whipped cream and cherries."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Ice Cream Sundae</h3>
+            <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <p class="menu-desc">Three scoops of artisan ice cream with hot fudge, whipped cream and cherries.</p>
+          <div class="menu-actions">
+            <span class="price">₹249</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="desserts">
+        <span class="badge-bestseller">Bestseller</span>
+        <span class="menu-cat-badge dessert-badge"><i class="fas fa-birthday-cake"></i> Dessert</span>
+        <div class="menu-img-wrap">
+          <img src="https://images.unsplash.com/photo-1605807646983-377bc5a76493?q=80&w=700&auto=format&fit=crop" alt="Royal Tiramisu" class="menu-img">
+          <div class="quick-view-overlay">
+            <button class="quick-view-btn" data-name="Royal Tiramisu" data-price="₹329" data-rating="5.0" data-desc="Classic Italian dessert — espresso-soaked ladyfingers with a mascarpone cloud."><i class="fas fa-eye"></i> Quick View</button>
+          </div>
+        </div>
+        <div class="menu-info">
+          <div class="menu-meta">
+            <h3>Royal Tiramisu</h3>
+            <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+          </div>
+          <p class="menu-desc">Espresso-soaked ladyfingers layered with a silky mascarpone cloud.</p>
+          <div class="menu-actions">
+            <span class="price">₹329</span>
+            <div class="action-btns">
+              <button class="wishlist-btn" title="Add to Favorites"><i class="far fa-heart"></i></button>
+              <button class="add-cart-btn"><i class="fas fa-shopping-bag"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-grid -->
+  </section>
+
+  <!-- Quick View Modal -->
+  <div id="quick-view-modal" class="qv-modal" aria-hidden="true">
+    <div class="qv-overlay"></div>
+    <div class="qv-box" role="dialog" aria-labelledby="qv-name">
+      <button class="qv-close" id="qv-close-btn" aria-label="Close"><i class="fas fa-times"></i></button>
+      <h3 id="qv-name"></h3>
+      <p id="qv-desc"></p>
+      <div class="qv-footer">
+        <span id="qv-price" class="price"></span>
+        <span id="qv-rating" class="rating"><i class="fas fa-star"></i> </span>
+        <button class="add-cart-btn qv-add-btn"><i class="fas fa-shopping-bag"></i> Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════
+       SEAT BOOKING SECTION
+  ══════════════════════════════════════════ -->
+  <section id="booking" class="seat-booking-section reservation">
+    <div class="section-header">
+      <h2 class="text-gold">Book Your Seat</h2>
+      <p>Choose your preferred table and time slot — we'll have everything ready for you.</p>
+    </div>
+
+    <div class="booking-layout">
+      <!-- Seat Map -->
+      <div class="seat-map-panel">
+        <div class="seat-map-header">
+          <h4><i class="fas fa-map-marked-alt"></i> Select a Table</h4>
+          <div class="seat-legend">
+            <span class="legend-dot available"></span> Available
+            <span class="legend-dot selected"></span> Selected
+            <span class="legend-dot booked"></span> Booked
+          </div>
+        </div>
+
+        <!-- Floor Layout -->
+        <div class="cafe-floor">
+          <div class="floor-label">🪟 Window Side</div>
+          <div class="seats-row">
+            <div class="seat-table" data-table="W1" data-capacity="2"><i class="fas fa-chair"></i><span>W1</span><small>2 seats</small></div>
+            <div class="seat-table" data-table="W2" data-capacity="2"><i class="fas fa-chair"></i><span>W2</span><small>2 seats</small></div>
+            <div class="seat-table" data-table="W3" data-capacity="4"><i class="fas fa-chair"></i><span>W3</span><small>4 seats</small></div>
+            <div class="seat-table booked" data-table="W4" data-capacity="2"><i class="fas fa-chair"></i><span>W4</span><small>Booked</small></div>
+          </div>
+          <div class="floor-divider"></div>
+          <div class="floor-label">🏛️ Main Hall</div>
+          <div class="seats-row">
+            <div class="seat-table" data-table="M1" data-capacity="4"><i class="fas fa-chair"></i><span>M1</span><small>4 seats</small></div>
+            <div class="seat-table booked" data-table="M2" data-capacity="6"><i class="fas fa-chair"></i><span>M2</span><small>Booked</small></div>
+            <div class="seat-table" data-table="M3" data-capacity="4"><i class="fas fa-chair"></i><span>M3</span><small>4 seats</small></div>
+            <div class="seat-table" data-table="M4" data-capacity="6"><i class="fas fa-chair"></i><span>M4</span><small>6 seats</small></div>
+            <div class="seat-table" data-table="M5" data-capacity="4"><i class="fas fa-chair"></i><span>M5</span><small>4 seats</small></div>
+          </div>
+          <div class="floor-divider"></div>
+          <div class="floor-label">🌿 Garden View</div>
+          <div class="seats-row">
+            <div class="seat-table" data-table="G1" data-capacity="2"><i class="fas fa-chair"></i><span>G1</span><small>2 seats</small></div>
+            <div class="seat-table" data-table="G2" data-capacity="4"><i class="fas fa-chair"></i><span>G2</span><small>4 seats</small></div>
+            <div class="seat-table booked" data-table="G3" data-capacity="2"><i class="fas fa-chair"></i><span>G3</span><small>Booked</small></div>
+            <div class="seat-table" data-table="G4" data-capacity="4"><i class="fas fa-chair"></i><span>G4</span><small>4 seats</small></div>
+          </div>
+          <div class="floor-label stage-label">☕ Counter / Bar</div>
+        </div>
+
+        <div class="selected-table-info" id="selected-table-info">
+          <i class="fas fa-info-circle"></i> Click a table to select it
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="booking-form-panel">
+        <form id="booking-form">
+          <h4 class="booking-form-title"><i class="fas fa-calendar-check"></i> Booking Details</h4>
+
+          <div class="form-group">
+            <label><i class="fas fa-chair"></i> Selected Table</label>
+            <input type="text" class="form-control" id="selected-table-input" placeholder="Choose a table from the map" readonly>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-user"></i> Full Name</label>
+            <input type="text" class="form-control" placeholder="Your Full Name" required>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-phone"></i> Phone</label>
+            <input type="tel" class="form-control" placeholder="+91 Phone Number" required>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-envelope"></i> Email</label>
+            <input type="email" class="form-control" placeholder="Email Address">
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label><i class="fas fa-calendar"></i> Date</label>
+              <input type="date" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label><i class="fas fa-clock"></i> Time</label>
+              <select class="form-control">
+                <option>08:00 AM</option>
+                <option>09:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>01:00 PM</option>
+                <option>02:00 PM</option>
+                <option>03:00 PM</option>
+                <option>04:00 PM</option>
+                <option>05:00 PM</option>
+                <option>06:00 PM</option>
+                <option>07:00 PM</option>
+                <option>08:00 PM</option>
+                <option>09:00 PM</option>
+                <option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-users"></i> Number of Guests</label>
+            <select class="form-control">
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>3 People</option>
+              <option>4 People</option>
+              <option>5 People</option>
+              <option>6+ People</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label><i class="fas fa-comment"></i> Special Requests</label>
+            <textarea class="form-control" rows="3" placeholder="Birthday celebration? Dietary needs? Let us know…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary submit-btn"><i class="fas fa-check-circle"></i> Confirm Booking</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features">
+    <div class="section-header">
+      <h2 class="text-gold">The Royal Standard</h2>
+      <p>Why thousands of guests choose Royal Café as their favourite spot in the city.</p>
+    </div>
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-star"></i></div>
+        <h3>Premium Taste</h3>
+        <p>Every dish and beverage is crafted with hand-selected, globally-sourced ingredients to deliver flavours that linger long after the last sip.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+        <h3>Master Chefs</h3>
+        <p>Our culinary team boasts over 50 years of combined experience in Michelin-starred kitchens across Europe and Asia.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-music"></i></div>
+        <h3>Live Music</h3>
+        <p>Enjoy soulful jazz and acoustic performances every Friday &amp; Saturday evening from 7 PM — the perfect dining companion.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+        <h3>High-Speed Wi-Fi</h3>
+        <p>Stay connected with complimentary 1 Gbps fibre Wi-Fi throughout the entire café — perfect for remote work or meetings.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+        <h3>Organic &amp; Fresh</h3>
+        <p>We partner with certified organic farms to bring you the freshest seasonal produce, delivered daily to our kitchen.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-concierge-bell"></i></div>
+        <h3>Royal Service</h3>
+        <p>Our dedicated service team is trained to anticipate your every need — from personalized menus to allergy-friendly alternatives.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-parking"></i></div>
+        <h3>Valet Parking</h3>
+        <p>Complimentary valet parking is available for all dine-in guests — arrive in style and leave without the hassle.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Hygiene Certified</h3>
+        <p>FSSAI 5-star hygiene rated. Our kitchen maintains the highest sanitation standards — inspected and certified monthly.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS SECTION ═══ -->
+  <section class="testimonials">
+    <div class="section-header">
+      <h2 class="text-gold">What Our Guests Say</h2>
+      <p>Real words from real people who have experienced the Royal Café difference.</p>
+    </div>
+    <div class="testimonials-grid">
+
+      <div class="testimonial-card">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"Absolutely the best café in Chennai. The Hazelnut Latte and Tiramisu are divine — I come here every single weekend and it never disappoints!"</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="Priya S" class="testi-avatar">
+          <div>
+            <strong>Priya Sharma</strong>
+            <span>Food Blogger · Chennai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card featured-testi">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"Royal Café redefined what a premium café experience means. The ambience is stunning, the service is impeccable, and every item on the menu is a masterpiece."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" alt="Arjun M" class="testi-avatar">
+          <div>
+            <strong>Arjun Mehta</strong>
+            <span>Verified Guest · Mumbai</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+        <p class="testi-text">"The Caramel Macchiato here is out of this world. I've tried cafés across 12 countries and this easily ranks among the very best."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=100&auto=format&fit=crop" alt="Sneha R" class="testi-avatar">
+          <div>
+            <strong>Sneha Raj</strong>
+            <span>Travel Writer · Bengaluru</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"We had our anniversary dinner here. The table reservation process was seamless and the chef surprised us with a complimentary Red Velvet Cake. Magical evening!"</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=100&auto=format&fit=crop" alt="Karthik N" class="testi-avatar">
+          <div>
+            <strong>Karthik &amp; Divya</strong>
+            <span>Anniversary Dinner · Chennai</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Rating Summary Strip -->
+    <div class="rating-strip">
+      <div class="rating-item">
+        <span class="rating-num">4.9</span>
+        <div class="rating-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <span class="rating-label">Google Reviews</span>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-item">
+        <span class="rating-num">4.8</span>
+        <div class="rating-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <span class="rating-label">Zomato</span>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-item">
+        <span class="rating-num">4.9</span>
+        <div class="rating-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <span class="rating-label">Swiggy</span>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-item">
+        <span class="rating-num">50K+</span>
+        <div class="rating-stars" style="font-size:1.1rem;color:var(--gold);"><i class="fas fa-users"></i></div>
+        <span class="rating-label">Happy Guests</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <div class="section-header">
+      <h2 class="text-gold">Our Gallery</h2>
+      <p>Step inside Royal Café — where every corner is a photograph waiting to be taken.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=900&auto=format&fit=crop" alt="Cafe Ambience">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>The Royal Interior</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=900&auto=format&fit=crop" alt="Coffee Art">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>Latte Art in Progress</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1605807646983-377bc5a76493?q=80&w=900&auto=format&fit=crop" alt="Tiramisu">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>Royal Tiramisu</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?q=80&w=900&auto=format&fit=crop" alt="Dining">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>Fine Dining Setup</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?q=80&w=900&auto=format&fit=crop" alt="Coffee Brew">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>Artisan Coffee Brew</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=900&auto=format&fit=crop" alt="Cheesecake">
+        <div class="gallery-overlay">
+          <i class="fas fa-search-plus"></i>
+          <span>Signature Cheesecake</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       LOCATION & CONTACT SECTION
+  ══════════════════════════════════════════ -->
+  <section id="location" class="location-section">
+    <div class="section-header">
+      <h2 class="text-gold">Visit Royal Café</h2>
+      <p>Experience the royal treatment in person. Here is where you can find us.</p>
+    </div>
+    
+    <div class="location-layout">
+      <!-- Contact Info Cards -->
+      <div class="contact-info-panel">
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="info-details">
+            <h4>Our Address</h4>
+            <p>123 Premium Street, Elite District<br>Chennai, Tamil Nadu 600001</p>
+          </div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-clock"></i></div>
+          <div class="info-details">
+            <h4>Opening Hours</h4>
+            <p>Monday - Friday: 8:00 AM - 11:00 PM<br>Weekends: 8:00 AM - 12:00 AM</p>
+          </div>
+        </div>
+        
+        <div class="info-card">
+          <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="info-details">
+            <h4>Contact Us</h4>
+            <p>+91 98765 43210<br>reservations@royalcafe.com</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Embedded Map -->
+      <div class="map-panel">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.115003923507!2d80.24350171527014!3d13.060416990797378!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266479f6498bb%3A0xc346a0669cebe60c!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1655294528154!5m2!1sen!2sin" 
+          width="100%" 
+          height="100%" 
+          style="border:0; border-radius: 12px; min-height: 350px;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Royal Café</div>
+        <p>Experience the perfect blend of luxury and taste in every sip and bite.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#reservation">Book Table</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 123 Premium Street, Chennai, TN, India</p>
+        <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+        <p><i class="fas fa-envelope"></i> info@royalcafe.com</p>
+        <p><i class="fas fa-clock"></i> Mon - Sun: 8:00 AM - 11:00 PM</p>
+      </div>
+      
+      <div class="footer-newsletter">
+        <h4>Newsletter</h4>
+        <p>Subscribe for exclusive offers.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your Email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Royal Café. Designed with <span class="text-gold">❤️</span> for luxury.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
